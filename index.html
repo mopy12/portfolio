@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0c0c0c" />
+    <meta name="description" content="수학과 빅데이터응용학을 공부하며 데이터로 문제를 해결하는 학생의 포트폴리오" />
+    <title>Math × Data — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&family=Noto+Sans+KR:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="hero" id="top">
+        <nav class="nav reveal" aria-label="주요 메뉴">
+          <a href="#about">About</a>
+          <a href="#capabilities">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="hero-title reveal">
+          <p>MATHEMATICS · BIG DATA · PORTFOLIO</p>
+          <h1>Math × Data</h1>
+        </div>
+
+        <div class="portrait-wrap reveal" data-magnet>
+          <div class="portrait-glow"></div>
+          <img src="assets/hero-character.png" alt="포트폴리오 캐릭터" />
+          <div class="portrait-label label-left"><span>01</span> ANALYZE</div>
+          <div class="portrait-label label-right"><span>02</span> PREDICT</div>
+        </div>
+
+        <div class="hero-bottom">
+          <p class="hero-intro reveal">수학적 사고로 데이터를 구조화하고<br />현실의 문제를 예측합니다.</p>
+          <a class="gradient-button reveal" href="#projects">Explore work <span>↗</span></a>
+        </div>
+        <span class="scroll-mark">SCROLL &nbsp; ↘</span>
+      </section>
+
+      <section class="marquee" aria-label="기술과 분석 주제">
+        <div class="marquee-track" data-direction="right"></div>
+        <div class="marquee-track" data-direction="left"></div>
+      </section>
+
+      <section class="about" id="about">
+        <div class="float-shape shape-sigma reveal">Σ</div>
+        <div class="float-shape shape-code reveal">{ }</div>
+        <div class="float-shape shape-chart reveal"><i></i><i></i><i></i></div>
+        <div class="float-shape shape-binary reveal">01</div>
+        <div class="about-inner">
+          <h2 class="display-title reveal">About me</h2>
+          <p class="animated-text" data-animated-text>수학과 빅데이터응용학을 복수전공하며 Python과 R로 데이터를 분석합니다. 교통사고 위험도와 스포츠 경기 결과를 예측하며 데이터 전처리부터 모델 설계와 평가까지 경험했습니다. 데이터를 읽는 분석력과 사람에게 설명하는 힘으로 의미 있는 결과를 만들고 싶습니다.</p>
+          <a class="gradient-button reveal" href="#contact">Contact me <span>↗</span></a>
+        </div>
+      </section>
+
+      <section class="capabilities" id="capabilities">
+        <h2 class="light-title reveal">Capabilities</h2>
+        <div class="capability-list">
+          <article class="capability reveal"><strong>01</strong><div><h3>Predictive Modeling</h3><p>Random Forest와 Support Vector Machine으로 결과를 예측하고 RMSE, MAE, 상관계수로 모델 성능을 비교합니다.</p></div></article>
+          <article class="capability reveal"><strong>02</strong><div><h3>Data Preparation</h3><p>결측값과 범주형 변수를 처리하고 지역 정보를 재구성해 분석 목적에 맞는 데이터셋을 설계합니다.</p></div></article>
+          <article class="capability reveal"><strong>03</strong><div><h3>Sports Analytics</h3><p>NBA 정규시즌과 플레이오프, NCAA 토너먼트 데이터를 바탕으로 경기 결과와 우승 가능성을 분석합니다.</p></div></article>
+          <article class="capability reveal"><strong>04</strong><div><h3>Communication</h3><p>분석 결과를 발표자료와 보고서로 전달하고, 교육 현장에서는 상대의 수준에 맞춰 복잡한 개념을 설명합니다.</p></div></article>
+          <article class="capability reveal"><strong>05</strong><div><h3>Problem Solving</h3><p>문제의 원인을 관찰하고 맞춤 전략을 설계한 뒤 결과를 확인하며 해결 방법을 지속적으로 개선합니다.</p></div></article>
+        </div>
+      </section>
+
+      <section class="projects" id="projects">
+        <h2 class="display-title reveal">Projects</h2>
+        <div class="project-stack">
+          <div class="card-stage">
+            <article class="project-card" data-project="0">
+              <header><strong>01</strong><div><span>TEAM · 3 PEOPLE · 2 MONTHS</span><h3>ECLO Forecast</h3></div><p>사고 시간·지역·기상·도로 정보를 이용해 교통사고 피해 수준을 예측했습니다. 이상치를 실제 대형 사고의 특성으로 판단해 보존하고 지역 변수를 도시·구·동으로 재구성했습니다.</p></header>
+              <div class="project-tags"><span>R</span><span>Random Forest</span><span>SVM</span><span>RMSE · MAE · CORR</span></div>
+              <div class="project-visual traffic-visual">
+                <div class="grid-lines"></div><i class="road road-one"></i><i class="road road-two"></i>
+                <b class="risk risk-one"></b><b class="risk risk-two"></b><b class="risk risk-three"></b>
+                <div class="visual-copy"><small>TARGET VARIABLE</small><strong>ECLO</strong><span>ACCIDENT SEVERITY PREDICTION</span></div>
+                <div class="metric metric-a"><span>MODEL 01</span><b>RF</b></div><div class="metric metric-b"><span>MODEL 02</span><b>SVM</b></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="card-stage">
+            <article class="project-card" data-project="1">
+              <header><strong>02</strong><div><span>TEAM · 3 MONTHS</span><h3>NBA Champion</h3></div><p>정규시즌과 플레이오프 데이터를 함께 사용해 NBA 우승팀을 예측했습니다. 공식 API와 Kaggle 데이터를 가공하고 Random Forest 분석 코드를 담당했습니다.</p></header>
+              <div class="project-tags"><span>Sports Data</span><span>Official API</span><span>Kaggle</span><span>Random Forest</span></div>
+              <div class="project-visual nba-visual">
+                <div class="grid-lines"></div><div class="basketball"><i></i><i></i></div>
+                <div class="visual-copy"><small>SEASON + PLAYOFF</small><strong>NBA</strong><span>CHAMPIONSHIP PREDICTION</span></div>
+                <div class="bar-set"><i style="--h:38%"></i><i style="--h:61%"></i><i style="--h:48%"></i><i style="--h:78%"></i><i style="--h:92%"></i></div>
+              </div>
+            </article>
+          </div>
+
+          <div class="card-stage">
+            <article class="project-card" data-project="2">
+              <header><strong>03</strong><div><span>INDIVIDUAL · REPORT</span><h3>NCAA Probability</h3></div><p>NCAA 토너먼트의 팀별 경기 승리 확률을 예측했습니다. 데이터 탐색과 전처리부터 모델링, 결과 해석, 보고서 작성까지 분석 전 과정을 독립적으로 수행했습니다.</p></header>
+              <div class="project-tags"><span>Probability</span><span>Tournament</span><span>Modeling</span><span>Report</span></div>
+              <div class="project-visual ncaa-visual">
+                <div class="grid-lines"></div><div class="bracket"><i></i><i></i><i></i><i></i></div>
+                <div class="visual-copy"><small>WIN PROBABILITY</small><strong>P(WIN)</strong><span>NCAA TOURNAMENT MODEL</span></div>
+                <div class="probability"><span>ROUND / 64</span><b>78.4%</b><i></i></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience" id="experience">
+        <p class="section-kicker reveal">EXPERIENCE BEYOND DATA</p>
+        <div class="experience-grid">
+          <article class="reveal"><span>2+ YEARS · PRESENT</span><h3>수학 학원 강사<br />& 개인 과외</h3><p>학생별 취약점을 분석하고 맞춤형 수업을 설계해 50점에서 100점, 40점대에서 70점대로 성적 향상을 이끌었습니다.</p><strong>ANALYZE → ADAPT → GROW</strong></article>
+          <article class="reveal"><span>2.5 YEARS</span><h3>카페<br />스태프</h3><p>주문이 집중되는 시간대에 작업 우선순위와 동선을 조정하고 역할을 분담해 빠르고 정확한 서비스를 유지했습니다.</p><strong>ACCURACY · TEAMWORK · SPEED</strong></article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <p>READY FOR THE NEXT QUESTION?</p>
+        <h2 class="display-title">Let's solve it.</h2>
+        <div class="score-strip"><span>3 DATA PROJECTS</span><span>2+ YEARS TEACHING</span><span>50 → 100 SCORE</span></div>
+        <div class="contact-links">
+          <a href="https://github.com/mopy12" target="_blank" rel="noreferrer">github.com/mopy12 <span>↗</span></a>
+          <a href="mailto:your.email@example.com">your.email@example.com <span>↗</span></a>
+        </div>
+        <small>이름과 이메일 주소는 실제 정보로 교체해 주세요.</small>
+      </section>
+    </main>
+  </body>
+</html>
